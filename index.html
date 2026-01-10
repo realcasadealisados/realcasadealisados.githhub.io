@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>REAL</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        /* NAVBAR */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255,255,255,0.95);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24=px;
+            letter-spacing: 3px;
+            color: #c9a24d;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 20px;
+            font-weight: 500;
+        }
+
+        nav a:hover { color: #c9a24d; }
+
+        /* HEADER */
+        header {
+            background: url("icono1.png") center/cover no-repeat;
+            padding: 440px 100px 100px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem; /* MISMO TAMAÑO GRANDE */
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: white;
+            font-size: 1.2rem;
+            margin: 0;
+        }
+
+        section {
+            max-width: 1100px;
+            margin: auto;
+            padding: 70px 20px;
+        }
+
+        h2 {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 50px;
+        }
+
+        /* OLEO */
+        .oleo {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .oleo img {
+            width: 100%;
+            border-radius: 18px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .oleo-text h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .oleo-text p {
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        /* PRODUCTOS */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .product-card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .product-card h4 {
+            color: #c79b63;
+        }
+
+        /* GALERIA */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .oleo {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            header h1 {
+                font-size: 3rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">REAL</div>
+    <div>
+        <a href="#oleo">Óleo</a>
+        <a href="#productos">Productos</a>
+        <a href="#galeria">Galería</a>
+    </div>
+</nav>
+
+<header>
+    <h1>REAL</h1>
+    <p style="font-size: 0.9rem; letter-spacing: 0.5px; opacity: 0.85;">
+    Ten el cabello que sueñas
+</p>
+<a href="#contacto" style="
+    display: inline-block;
+    margin-top: 40px;
+    padding: 14px 36px;
+    background: #6f5a7a;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 16px;
+    letter-spacing: 1px;
+">
+    Agendar cita
+</a>
+
+</header>
+
+<!-- 2️⃣ OLEO -->
+<section id="oleo">
+    <div class="oleo">
+        <img src="oleo.jpg" alt="Óleo Capilar Cony">
+        <div class="oleo-text">
+            <h3>Tu cabello merece un brillo de alto nivel ✨</h3>
+            <p>
+                Descubre nuestro <strong>Óleo Capilar Cony con 7 Esencias</strong>.
+                Argán, Coco, Almendras, Aguacate, Jojoba, Murumuru y Babasú 🌿
+            </p>
+            <p>
+                Nutre profundamente, hidrata, cuida las puntas y protege del calor
+                de planchas y secadores 🔥💆‍♀
+            </p>
+            <p>
+                💫 Brillo, suavidad y efecto espejo.
+                100% vegano💇‍♀️✨
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 3️⃣ PRODUCTOS -->
+<section id="productos">
+    <h2>Productos</h2>
+    <div class="products">
+        <div class="product-card">
+            <img src="Alisado1.jpg">
+            <h3>Alisado Vegano Pro</h3>
+            <h4>$200.000</h4>
+            <p>Es de nuestra línea premium, con mayor concentración de vitaminas para hidratar y nutrir profundamente tu cabello.</p>
+        </div>
+
+        <div class="product-card">
+            <img src="Alisado2.jpg">
+            <h3>✨ESSENCIAL✨</h3>
+            <h4>$180.000</h4>
+            <p> Un alisado progresivo enjuagable con 14 proteínas vegetales 🌱 que transforma tu cabello dejándolo liso, disciplinado, nutrido y con un brillo espectacular ✨.
+</p>
+        </div>
+
+        <div class="product-card">
+            <img src="Alisado7.jpg">
+            <h3>💎 COLOR LISS VIP💎</h3>
+            <h4>$220.000</h4>
+            <p>Perfecto para cabellos con color ya que no barre y recontruye tu hebra capilar</p>
+        </div>
+    </div>
+</section>
+
+<section id="productos">
+<h2>Hidrataciones</h2>
+
+<div class="products">
+  <div class="product-card">
+    <img src="Alisado6.jpg" style="width:250px;">
+    <h3>HYDRA LISS PRO</h3>
+    <h4>$110.000</h4>
+    <p>Reduce frizz y da brillo, Cabello liso.</p>
+  </div>
+
+  <div class="product-card">
+    <img src="Alisado5.jpg" style="width:250px;">
+    <h3>HYDRA GLOW PRO</h3>
+    <h4>$130.000</h4>
+    <p>Reduce frizz y da brillo, Cabello rizado.</p>
+  </div>
+</div>
+</section>
+
+<!-- 4️⃣ GALERIA -->
+<section id="galeria">
+    <h2>Galería</h2>
+    <div class="gallery">
+        <img src="Alisado1.jpg">
+        <img src="Alisado2.jpg">
+        <img src="Alisado3.jpg">
+        <img src="Alisado4.jpg">
+    </div>
+</section>
+<section id="contacto">
+    <div class="contact-info">
+        <p>📞 WhatsApp: <strong>+57 304 6515685</strong></p>
+        <p>📍 Aranjuez, Carrera 51 #92-7 interior 202, diagonal a Comfama  
+</p>
+<p>Horario: Lunes a domingo de 9 am a 6 pm</p>
+        <a class="btn" href="https://api.whatsapp.com/send?phone=573046515685" target="_blank">Enviar Mensaje</a>
+    </div>
+</section>
+
+
+<footer>
+    <p>© 2026 REAL – Ten el cabello que sueñas</p>
+</footer>
+
+</body>
+</html>
+
